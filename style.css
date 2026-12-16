@@ -1,0 +1,21 @@
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:#080d20;color:#f3f7ff;font-family:Arial,Helvetica,sans-serif}
+body{display:flex;justify-content:center;align-items:center;padding:18px}
+.game-shell{width:min(100%,1020px);text-align:center}
+header h1{margin:0;color:#76e6ff;letter-spacing:5px;font-size:clamp(24px,4vw,42px);text-shadow:0 0 20px #1381b8}
+header p{margin:6px 0 16px;color:#a7b7d6}
+.game-panel{position:relative;overflow:hidden;border:2px solid #315477;border-radius:14px;background:#050b1d;box-shadow:0 12px 40px #0008}
+.hud{position:absolute;z-index:2;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;background:linear-gradient(#08152add,transparent);font-size:16px;pointer-events:none}
+#health{color:#ff718c;letter-spacing:2px;white-space:nowrap}#status{color:#8ce9ff}
+canvas{display:block;width:100%;height:auto;aspect-ratio:16/9}
+.overlay{position:absolute;z-index:3;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#030b1cbd;padding:20px}
+.overlay.hidden{display:none}
+.overlay h2{font-size:clamp(23px,3.5vw,38px);margin:0 0 12px}
+.overlay p{line-height:1.8;color:#d4e2f5;margin:0 0 22px}
+button{border:0;border-radius:8px;background:#55d9f7;color:#061426;font-weight:800;font-size:15px;padding:11px 20px;cursor:pointer;transition:background .15s,transform .15s}
+button:hover:not(:disabled){background:#a1f0ff;transform:translateY(-1px)}button:focus-visible{outline:3px solid white;outline-offset:3px}
+button:disabled{opacity:.45;cursor:not-allowed}
+footer{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;color:#b4c5df;font-size:14px}
+.actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.actions button{font-size:13px;padding:9px 13px;background:#29445f;color:#fff}
+@media(max-width:600px){body{padding:8px}.hud{padding:7px 9px;font-size:11px;gap:5px}.overlay p{font-size:12px;line-height:1.45;margin-bottom:10px}.overlay h2{font-size:20px}.overlay button{padding:9px 14px;font-size:14px}footer{justify-content:center;gap:5px}header p{margin-bottom:9px}}

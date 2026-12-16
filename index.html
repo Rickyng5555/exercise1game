@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Space Shooter | Enhanced</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="game-shell">
+    <header><h1>SPACE SHOOTER</h1><p>Enhanced arcade edition</p></header>
+    <section class="game-panel" aria-label="Space Shooter game">
+      <div class="hud">
+        <span>Score: <strong id="score">0</strong></span>
+        <span>Health: <strong id="health" aria-label="3 of 3 health">♥ ♥ ♥</strong></span>
+        <span id="status" aria-live="polite">Ready</span>
+      </div>
+      <canvas id="game" width="960" height="540" aria-label="Space Shooter play area"></canvas>
+      <div class="overlay" id="overlay">
+        <h2 id="overlayTitle">Ready to launch?</h2>
+        <p id="overlayText">Move: ← → or A / D<br>Fire: Space<br>Pause: P or the Pause button<br>Survive and destroy enemy ships!</p>
+        <button id="startButton" type="button">Start Game</button>
+      </div>
+    </section>
+    <footer>
+      <p><strong>Controls:</strong> ← / → or A / D move · Space shoot · P pause</p>
+      <div class="actions">
+        <button id="pauseButton" type="button" disabled>Pause</button>
+        <button id="restartButton" type="button">Restart</button>
+        <button id="muteButton" type="button" aria-pressed="false">Sound: On</button>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
